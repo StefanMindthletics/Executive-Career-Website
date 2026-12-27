@@ -1,0 +1,79 @@
+---
+import Arrow from "../Arrow.astro";
+import '@fontsource-variable/newsreader/index.css';
+import '@fontsource-variable/manrope/index.css';
+import '../style.css';
+import Landscape from '../Landscape.astro';
+import site from '../data/site.json';
+
+export function getStaticPaths() {
+  return site.sections.map(({slug}, index)=>({params:{section:slug || undefined},props:{index}}));
+}
+const {index}=Astro.props;
+const {name,sections,approved}=site;
+const current=sections[index];
+const url=({slug})=>import.meta.env.BASE_URL+(slug?slug+'/':'');
+const files=import.meta.glob('../data/*.json',{eager:true,import:'default'});
+const items=index?files['../data/'+current.slug+'.json']:[];
+const number=i=>String(i).padStart(2,'0');
+const next=sections[(index+1)%sections.length];
+if (approved && index && !items.some(item=>item.title?.trim() && item.body?.trim())) {
+  throw Error('Missing content for '+current.title);
+}
+---
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8"/>
+ <meta name="viewport" content="width=device-width, initial-scale=1"/>
+ {!approved && <meta name="robots" content="noindex,nofollow"/>}
+ <title>{index?current.title+' | '+name:name+' | Executive Portfolio'}</title>
+</head>
+<body>
+<header><div class="wrap bar">
+ <a class="brand" href={url(sections[0])} aria-label={name+' home'}>S<span>G</span>A</a>
+ <button aria-controls="menu" aria-expanded="false">Menu ☰</button>
+ <nav id="menu">{sections.map((s,i)=><a href={url(s)} aria-current={index===i?'page':undefined}>{s.nav}{i===8 && <Arrow/>}</a>)}</nav>
+</div></header>
+<main>
+ <div class:list={['hero',{inner:index>0}]}>
+  <Landscape/>
+  <div class="wrap intro">
+   <div class="label">{index ? 'Portfolio / '+number(index) : 'Executive Portfolio'}</div>
+   <h1>{index?current.title:name}</h1>
+   {!index && <div class="actions">
+    <a class="primary" href={url(sections[1])}>Executive Profile <span>→</span></a>
+    <a href={url(sections[8])}>Get in Touch <span><Arrow/></span></a>
+   </div>}
+  </div>
+ </div>
+ {index===0 ? <section class="directory">
+  <div class="wrap">
+   <div class="label">Explore the portfolio</div>
+   <div class="grid">{sections.slice(1).map((s,i)=>
+    <a href={url(s)}><small>{number(i+1)}</small><span>{s.title}</span><b><Arrow/></b></a>)}</div>
+  </div>
+ </section> : <section class="wrap content">
+  {items.length ? items.map(item=><article>
+   {item.meta && <small>{item.meta}</small>}
+   <h2>{item.title}</h2><p>{item.body}</p>
+   {item.url && <a href={item.url}>{item.linkText || 'Read more'} <Arrow/></a>}
+  </article>) : <article><small>Temporary placeholder</small><p>{current.title} content is awaiting approval.</p></article>}
+  <a class="next" href={url(next)}>Next &nbsp; / &nbsp; {next.title} →</a>
+ </section>}
+</main>
+<footer class="wrap">© {name} {!approved && <span>Draft portfolio · Pending approval</span>}</footer>
+<script>
+ const button=document.querySelector('button')!;
+ function toggle(open:boolean){
+   button.setAttribute('aria-expanded',String(open));
+   button.textContent=open?'Close ×':'Menu ☰';
+ }
+ button.onclick=()=>toggle(button.getAttribute('aria-expanded')!=='true');
+ document.addEventListener('keydown',e=>{
+   if(e.key==='Escape' && button.getAttribute('aria-expanded')==='true'){
+     toggle(false); button.focus();
+   }
+ });
+</script>
+</body></html>

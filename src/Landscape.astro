@@ -1,0 +1,42 @@
+---
+ // Deterministic ridgelines keep the artwork identical across builds.
+let seed = 937;
+const random = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+function ridge(points, scale) {
+  const line = [];
+  function segment(x,y,u,v) {
+    if (u-x < 3) return line.push([Math.round(x),Math.round(y)]);
+    const mid = (y+v)/2 + (random()-.5)*Math.pow(u-x,.78)*scale;
+    segment(x,y,(x+u)/2,mid);
+    segment((x+u)/2,mid,u,v);
+  }
+  points.slice(1).forEach((p,i)=>segment(...points[i],...p));
+  return line.concat([points.at(-1)]);
+}
+const layers = [
+ ['#d6d3c7',[[0,490],[370,375],[520,410],[760,255],[850,310],[1110,172],[1450,320]]],
+ ['#acb7b6',[[0,500],[490,450],[730,327],[864,380],[1170,233],[1450,290]]],
+ ['#738996',[[0,550],[650,460],[850,365],[935,310],[990,317],[1150,159],[1200,202],[1260,186],[1450,330]]],
+ ['#425e70',[[0,580],[750,500],[1060,380],[1240,301],[1450,229]]],
+ ['#243f52',[[0,620],[790,550],[960,475],[1060,467],[1450,329]]],
+ ['#112b3d',[[0,650],[860,618],[1220,486],[1450,403]]]
+].map(([color,points],i)=>({color,line:ridge(points,i<3?1.35:.68)}));
+---
+<svg aria-hidden="true" viewBox="0 0 1440 620" preserveAspectRatio="none">
+ <defs>
+  <linearGradient id="mist"><stop stop-color="#faf8f2"/><stop offset=".32" stop-color="#faf8f2" stop-opacity=".98"/><stop offset=".68" stop-color="#faf8f2" stop-opacity="0"/></linearGradient>
+  <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#c59255"/><stop offset="1" stop-color="#f2dec0"/></linearGradient>
+  <filter id="paper"><feTurbulence baseFrequency=".54" numOctaves="3" stitchTiles="stitch"/></filter>
+ </defs>
+ <circle cx="971" cy="199" r="115" fill="url(#sun)"/>
+ {layers.map(({color,line},i)=><g fill={color}>
+  <polygon points={line.join(' ')+' 1450,670 0,670'}/>
+  {i===2 && line.map(([x,y],j)=>{
+   const [u,v]=line[j+1]||[x,y];
+   const d=25+random()*144;
+   return <path d={`M${x} ${y} L${u} ${v} l-18 29 -21 10 -${d} ${d}Z`} fill={v<y?'#faf8ef':'#18394e'} opacity={random()*.38}/>
+  })}
+ </g>)}
+ <rect width="100%" height="100%" filter="url(#paper)" opacity=".26"/>
+ <rect width="100%" height="100%" fill="url(#mist)"/>
+</svg>

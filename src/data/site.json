@@ -1,0 +1,15 @@
+{
+  "name": "Stefan Gabriel Andrei",
+  "approved": false,
+  "sections": [
+    {"slug":"","title":"Home","nav":"Home"},
+    {"slug":"profile","title":"Executive Profile","nav":"Profile"},
+    {"slug":"career","title":"Career & Achievements","nav":"Career"},
+    {"slug":"expertise","title":"Professional Expertise","nav":"Expertise"},
+    {"slug":"industries","title":"Industry Experience","nav":"Industries"},
+    {"slug":"applied-ai","title":"Applied AI","nav":"Applied AI"},
+    {"slug":"case-studies","title":"Case Studies","nav":"Case Studies"},
+    {"slug":"insights","title":"Insights & Articles","nav":"Insights"},
+    {"slug":"contact","title":"Contact","nav":"Contact"}
+  ]
+}
