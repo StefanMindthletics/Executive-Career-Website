@@ -1,7 +1,7 @@
 {
   "name": "Stefan Gabriel Andrei",
-  "approved": false,
-  "visualsApproved": false,
+  "approved": true,
+  "visualsApproved": true,
   "sections": [
     {"slug":"","title":"Home","nav":"Home"},
     {"slug":"profile","title":"Executive Profile","nav":"Profile"},
