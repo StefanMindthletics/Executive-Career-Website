@@ -1,0 +1,39 @@
+---
+import domains from './data/expertise.json';
+import families from './data/industries.json';
+import Visual from './Visual.astro';
+const {cases,base}=Astro.props;
+const sectors=families.flatMap(f=>f.entries);
+---
+<form id="filters" hidden>
+ <label>Expertise<select name="domain"><option value="">All domains</option>{domains.map(d=><option value={d.id}>{d.title}</option>)}</select></label>
+ <label>Industry<select name="sector"><option value="">All sectors</option>{families.map(f=><optgroup label={f.title}>{f.entries.map(s=><option value={s.id}>{s.title}</option>)}</optgroup>)}</select></label>
+ <button type="reset">Clear filters</button>
+ <output aria-live="polite"></output>
+</form>
+{cases.map(c=><article data-sector={c.sector} data-domains={c.domains.join(' ')}>
+ <div class="case-heading">
+  {c.scene && <Visual id={c.scene}/>}
+  <div><small>{sectors.find(s=>s.id===c.sector).title}</small>
+  <h2><a href={base+c.slug+'/'}>{c.title} →</a></h2></div>
+ </div>
+ <p class="case-note"><strong>{c.status}</strong> {c.summary}</p>
+</article>)}
+<script>
+const form=document.querySelector<HTMLFormElement>('#filters')!;
+form.hidden=false;
+function filter(){
+ const {domain,sector}=Object.fromEntries(new FormData(form)) as Record<string,string>;
+ let count=0;
+ const cards=document.querySelectorAll<HTMLElement>('[data-sector]');
+ cards.forEach(card=>{
+   card.hidden=!!((sector && sector!==card.dataset.sector)||(domain&&!card.dataset.domains!.split(' ').includes(domain)));
+   if(!card.hidden) count++;
+ });
+ form.querySelector('output')!.textContent=count?count+' of '+cards.length+' cases':'No matching cases. Try clearing the filters.';
+}
+form.onchange=filter;
+form.onreset=()=>setTimeout(filter);
+window.addEventListener('pageshow',filter);
+filter();
+</script>

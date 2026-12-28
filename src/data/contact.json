@@ -1,1 +1,10 @@
-[]
+{
+  "intro": "If you’re hiring for an executive role, I’d be glad to hear about the business challenge and what you want the new leader to accomplish.",
+  "linkedin": "https://www.linkedin.com/in/stefan-gabriel-andrei/",
+  "linkText": "View my LinkedIn profile",
+  "resources": [
+    "career",
+    "expertise",
+    "case-studies"
+  ]
+}

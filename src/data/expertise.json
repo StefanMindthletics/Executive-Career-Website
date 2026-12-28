@@ -1,1 +1,861 @@
-[]
+[
+  {
+    "id": "EXP-01",
+    "title": "Strategic accounts & partnerships",
+    "visual": "D01",
+    "entries": [
+      {
+        "title": "Customer Expansion",
+        "body": "I identify upselling and cross-selling opportunities grounded in demonstrated customer value and business requirements."
+      },
+      {
+        "title": "Strategic Partnership Management",
+        "body": "I build partnerships around shared business objectives, mutual value creation and accountable execution."
+      },
+      {
+        "title": "Global Account Management",
+        "body": "I manage strategic relationships across countries, business units and complex international organizations."
+      },
+      {
+        "title": "Enterprise Account Management",
+        "body": "I coordinate commercial, operational and technical stakeholders around enterprise customer requirements."
+      },
+      {
+        "title": "Key Account Development",
+        "body": "I build account-development strategies that protect existing business and identify sustainable growth opportunities."
+      },
+      {
+        "title": "Partner Ecosystem Management",
+        "body": "I align technology providers, telecommunications operators, commercial partners and enterprise customers."
+      },
+      {
+        "title": "Channel Strategy & Management",
+        "body": "I develop customer-facing operating models for direct enterprise and partner-led business channels."
+      },
+      {
+        "title": "Joint Success Planning",
+        "body": "I establish shared objectives, KPIs, owners, milestones and actions with strategic customers and partners."
+      },
+      {
+        "title": "Executive Relationship Management",
+        "body": "I build senior stakeholder relationships through credible advice, transparent communication and reliable execution."
+      },
+      {
+        "title": "Executive Business Reviews",
+        "body": "I establish MBR, QBR and executive-review practices focused on business value, risks, decisions and opportunities."
+      },
+      {
+        "title": "Co-Innovation",
+        "body": "I facilitate collaboration between customers, partners and internal technology teams to develop relevant new solutions."
+      },
+      {
+        "title": "Strategic Account Recovery",
+        "body": "I lead structured interventions to address deteriorating relationships, service issues and customer-retention risks."
+      },
+      {
+        "title": "Telecommunications Ecosystem Management",
+        "body": "I manage complex relationships between technology providers, mobile operators and enterprise customers."
+      },
+      {
+        "title": "CSP & MNO Partnership Management",
+        "body": "I develop strategic and operational governance for communications service providers and mobile network operators."
+      },
+      {
+        "title": "Connected Vehicle Solutions",
+        "body": "I support automotive IoT programs connecting manufacturers, telecommunications partners and technology platforms."
+      },
+      {
+        "title": "5G Enterprise Solutions",
+        "body": "I align enterprise requirements and partner delivery priorities involving 5G connectivity solutions."
+      },
+      {
+        "title": "Pharmaceutical Client Management",
+        "body": "I manage commercial relationships, client requirements and consulting proposals within pharmaceutical environments."
+      }
+    ],
+    "cases": [
+      "developing-a-strategic-enterprise-saas-and-consulting-opportunity-in-aviation",
+      "turning-global-customer-intelligence-into-a-commercial-growth-platform"
+    ]
+  },
+  {
+    "id": "EXP-02",
+    "title": "Business development & sales",
+    "visual": "D02",
+    "entries": [
+      {
+        "title": "Business Development Strategy",
+        "body": "I identify new revenue opportunities and develop structured approaches to market and business expansion."
+      },
+      {
+        "title": "Commercial Strategy",
+        "body": "I align customer segmentation, positioning, value propositions, sales and account development with commercial objectives."
+      },
+      {
+        "title": "B2B Sales Leadership",
+        "body": "I lead and support complex business-to-business sales initiatives involving senior decision-makers and multiple stakeholders."
+      },
+      {
+        "title": "Consultative Selling",
+        "body": "I diagnose customer business challenges and develop solutions around their strategic and operational needs."
+      },
+      {
+        "title": "Value-Based Selling",
+        "body": "I position solutions through their financial, operational and strategic value rather than their features alone."
+      },
+      {
+        "title": "Enterprise Sales",
+        "body": "I manage and contribute to complex enterprise opportunities involving technology, consulting and service solutions."
+      },
+      {
+        "title": "Strategic Negotiation",
+        "body": "I structure negotiations around business objectives, long-term relationships and mutually beneficial agreements."
+      },
+      {
+        "title": "Tender, RFP & RFQ Management",
+        "body": "I develop and coordinate complex commercial proposals and responses to international tenders."
+      },
+      {
+        "title": "ROI-Based Commercial Argumentation",
+        "body": "I quantify anticipated business benefits and translate analytical evidence into persuasive commercial arguments."
+      },
+      {
+        "title": "Solution Monetization",
+        "body": "I develop approaches for translating technology capabilities and customer use cases into commercial opportunities."
+      },
+      {
+        "title": "Pricing Strategy",
+        "body": "I use market research, customer value, competitive context and financial assumptions to inform pricing decisions."
+      },
+      {
+        "title": "New Business Line Development",
+        "body": "I assess and develop new services, commercial activities and business lines based on market opportunities."
+      },
+      {
+        "title": "B2B Marketing",
+        "body": "I design business-to-business marketing approaches that support positioning, lead development and sales."
+      },
+      {
+        "title": "B2C Marketing",
+        "body": "I develop consumer-oriented marketing recommendations based on market behavior and customer insights."
+      },
+      {
+        "title": "Value Proposition Development",
+        "body": "I translate customer requirements and competitive advantages into compelling product and service propositions."
+      },
+      {
+        "title": "Go-to-Market Strategy",
+        "body": "I contribute to commercialization strategies through segmentation, positioning, market assessment and business planning."
+      },
+      {
+        "title": "Marketing Communications",
+        "body": "I develop communication approaches that connect audience needs, business objectives and brand positioning."
+      },
+      {
+        "title": "IoT Security Solutions",
+        "body": "I develop customer-facing value propositions and adoption initiatives for IoT security capabilities."
+      },
+      {
+        "title": "SASE Business Applications",
+        "body": "I support commercial positioning and customer enablement involving secure connectivity and SASE solutions."
+      },
+      {
+        "title": "IoT Commercialization",
+        "body": "I connect emerging connectivity capabilities and enterprise use cases with partner growth and commercial opportunities."
+      },
+      {
+        "title": "Pharmaceutical Commercial Strategy",
+        "body": "I provide research-based commercial consultancy supporting pharmaceutical market and customer decisions."
+      }
+    ],
+    "cases": [
+      "designing-a-digital-growth-engine-for-a-premium-automotive-brand",
+      "turning-iot-intelligence-into-commercial-advantage",
+      "developing-a-strategic-enterprise-saas-and-consulting-opportunity-in-aviation"
+    ]
+  },
+  {
+    "id": "EXP-03",
+    "title": "Customer & Partner Success",
+    "visual": "D03",
+    "entries": [
+      {
+        "title": "Customer Success Strategy",
+        "body": "I establish Customer Success as a proactive business function focused on customer outcomes, retention and growth."
+      },
+      {
+        "title": "Customer Success Transformation",
+        "body": "I build and transform CS organizations, moving from reactive service management toward proactive, data-driven customer value creation."
+      },
+      {
+        "title": "Customer Success Operations (CS Ops)",
+        "body": "I develop the processes, systems, data, playbooks and governance required to scale Customer Success."
+      },
+      {
+        "title": "Customer Lifecycle Management",
+        "body": "I design and manage end-to-end journeys from acquisition and onboarding through adoption, renewal, expansion and advocacy."
+      },
+      {
+        "title": "Customer Onboarding",
+        "body": "I establish structured onboarding programs that clarify responsibilities, milestones and time-to-value objectives."
+      },
+      {
+        "title": "Time to Value (TTV)",
+        "body": "I design customer journeys that accelerate the realization of initial and sustained business value."
+      },
+      {
+        "title": "Product Adoption",
+        "body": "I develop adoption strategies based on customer needs, product usage, engagement and operational performance."
+      },
+      {
+        "title": "Customer Value Realization",
+        "body": "I connect product capabilities and services to measurable customer business outcomes."
+      },
+      {
+        "title": "Customer Health Scoring",
+        "body": "I design health-assessment frameworks combining commercial, behavioral, operational and relationship indicators."
+      },
+      {
+        "title": "Churn Prevention",
+        "body": "I develop predictive and proactive approaches to identifying customer risks and organizing recovery interventions."
+      },
+      {
+        "title": "Customer Retention",
+        "body": "I build retention programs that address the underlying causes of dissatisfaction, disengagement and commercial risk."
+      },
+      {
+        "title": "Renewal Management",
+        "body": "I lead renewal planning and execution in collaboration with commercial, operational and financial stakeholders."
+      },
+      {
+        "title": "Recurring Revenue Management",
+        "body": "I manage customer portfolios against ARR, retention, expansion and recurring revenue objectives."
+      },
+      {
+        "title": "Net Revenue Retention (NRR)",
+        "body": "I connect renewal, retention and expansion activities to NRR target accountability and performance management."
+      },
+      {
+        "title": "Customer Segmentation & Tiered Coverage",
+        "body": "I design differentiated customer coverage models based on strategic importance, needs, complexity and commercial potential."
+      },
+      {
+        "title": "Customer Advocacy",
+        "body": "I develop customer relationships and success stories that support trust, referenceability and commercial opportunities."
+      },
+      {
+        "title": "Customer Education & Enablement",
+        "body": "I develop educational programs, webinars, playbooks and advisory services to improve customer autonomy and adoption."
+      },
+      {
+        "title": "Partner Success Strategy",
+        "body": "I develop frameworks that help business and technology partners achieve their commercial and customer objectives."
+      },
+      {
+        "title": "Escalation Management",
+        "body": "I establish coordinated responses to complex customer, partner and operational escalations."
+      },
+      {
+        "title": "Service Level Management",
+        "body": "I connect SLA performance, customer expectations and operational improvement priorities."
+      },
+      {
+        "title": "Professional Services Management",
+        "body": "I manage customer-facing implementation, advisory and service-delivery responsibilities within technology environments."
+      },
+      {
+        "title": "IoT Customer & Partner Success",
+        "body": "I lead customer and partner programs focused on connectivity adoption, service performance and business value."
+      },
+      {
+        "title": "Connectivity Management Platforms",
+        "body": "I coordinate implementation, adoption and customer-facing management of enterprise connectivity platforms."
+      },
+      {
+        "title": "eSIM & eUICC Business Applications",
+        "body": "I coordinate customer and partner initiatives involving embedded SIM and remote connectivity-management technologies."
+      },
+      {
+        "title": "Technical Service Governance",
+        "body": "I coordinate technical service performance, incidents, escalations and improvement priorities with operational specialists."
+      }
+    ],
+    "cases": [
+      "building-a-global-customer-success-growth-engine",
+      "building-an-ai-first-customer-success-organization",
+      "from-contract-signature-to-revenue-realization",
+      "turning-iot-intelligence-into-commercial-advantage",
+      "from-reactive-operations-to-proactive-service-assurance",
+      "turning-customer-intelligence-into-recurring-revenue-growth"
+    ]
+  },
+  {
+    "id": "EXP-04",
+    "title": "Customer Experience & Excellence",
+    "visual": "D04",
+    "entries": [
+      {
+        "title": "Customer Experience Strategy",
+        "body": "I develop CX strategies that integrate customer expectations, operational capabilities and business objectives."
+      },
+      {
+        "title": "CX Transformation",
+        "body": "I help organizations embed customer-centric principles into their processes, management practices and decision-making."
+      },
+      {
+        "title": "Customer Journey Mapping",
+        "body": "I identify customer touchpoints, pain points, expectations and opportunities across complex customer journeys."
+      },
+      {
+        "title": "Customer Journey Redesign",
+        "body": "I redesign customer interactions and processes to reduce friction and improve experience."
+      },
+      {
+        "title": "Voice of the Customer (VoC)",
+        "body": "I design feedback programs that translate customer opinions into business intelligence and improvement priorities."
+      },
+      {
+        "title": "Voice of the Partner (VoP)",
+        "body": "I develop partner-feedback mechanisms that inform product, service, operational and commercial decisions."
+      },
+      {
+        "title": "Customer Experience Measurement",
+        "body": "I design CX measurement systems using NPS, CSAT, Customer Effort and business-specific indicators."
+      },
+      {
+        "title": "Closed-Loop Feedback",
+        "body": "I design feedback processes that connect customer signals with accountable owners, corrective actions and follow-up."
+      },
+      {
+        "title": "Customer Service Management",
+        "body": "I manage customer-facing service functions and coordinate service quality, communication and resolution processes."
+      },
+      {
+        "title": "Customer-Centric Culture",
+        "body": "I help leaders and employees translate customer orientation into practical behaviors and management routines."
+      },
+      {
+        "title": "Digital Customer Experience",
+        "body": "I design and improve customer experiences across digital platforms, applications and customer-facing technologies."
+      },
+      {
+        "title": "E-Reputation Management",
+        "body": "I implement customer-feedback and reputation-monitoring solutions that support business decisions and experience improvement."
+      },
+      {
+        "title": "Customer Relationship Management (CRM)",
+        "body": "I connect customer relationship processes, commercial information, engagement and technology to improve account management."
+      },
+      {
+        "title": "Customer Experience ROI",
+        "body": "I use research, operational data and financial analysis to assess and communicate the business value of CX initiatives."
+      },
+      {
+        "title": "Omnichannel Customer Experience",
+        "body": "I advise on coordinating customer interactions and feedback across physical, digital and service channels."
+      },
+      {
+        "title": "CX Technology Ecosystems",
+        "body": "I integrate customer-experience measurement, CRM, feedback, analytics and reporting solutions."
+      },
+      {
+        "title": "Medallia, Qualtrics & CX Platforms",
+        "body": "I have experience selling, implementing and managing enterprise CX solutions, including proprietary and third-party platforms."
+      },
+      {
+        "title": "Pharmaceutical Customer Excellence",
+        "body": "I develop CX and Voice of Customer approaches for pharmaceutical companies and their stakeholder ecosystems."
+      }
+    ],
+    "cases": [
+      "designing-a-digital-growth-engine-for-a-premium-automotive-brand",
+      "from-reactive-operations-to-proactive-service-assurance",
+      "ai-powered-customer-intelligence-and-contact-centre-transformation",
+      "building-a-customer-centric-operating-model-for-an-international-airline",
+      "enterprise-customer-experience-transformation-in-the-airline-industry",
+      "turning-global-customer-intelligence-into-a-commercial-growth-platform",
+      "from-customer-feedback-to-commercial-intelligence-applied-ai-in-pharmaceuticals"
+    ]
+  },
+  {
+    "id": "EXP-05",
+    "title": "Business strategy & transformation",
+    "visual": "D05",
+    "entries": [
+      {
+        "title": "Business Strategy",
+        "body": "I develop business strategies that connect market opportunities, organizational capabilities, customer needs and financial objectives."
+      },
+      {
+        "title": "Strategic Planning",
+        "body": "I translate business objectives into actionable roadmaps, milestones, responsibilities and performance indicators."
+      },
+      {
+        "title": "Business Transformation",
+        "body": "I redesign business functions, processes and operating models to improve customer value, efficiency and commercial performance."
+      },
+      {
+        "title": "Organizational Design",
+        "body": "I build organizational structures, define roles, clarify responsibilities and establish effective management practices."
+      },
+      {
+        "title": "Operating Model Development",
+        "body": "I design operating models that integrate people, processes, technology, governance and performance management."
+      },
+      {
+        "title": "Executive Governance",
+        "body": "I establish management and decision-making frameworks that improve accountability, transparency and execution."
+      },
+      {
+        "title": "Financial Planning & Budget Management",
+        "body": "I manage team, project and account budgets, connecting investment decisions with business priorities and anticipated returns."
+      },
+      {
+        "title": "Business Planning & P&L Modelling",
+        "body": "I develop business plans, financial projections and commercial scenarios for new ventures, products and acquisition opportunities."
+      },
+      {
+        "title": "Operational Excellence",
+        "body": "I improve operating practices through process optimization, performance measurement and clearer accountability."
+      },
+      {
+        "title": "Business Process Redesign",
+        "body": "I redesign workflows to improve efficiency, consistency, scalability and customer outcomes."
+      },
+      {
+        "title": "Change Management",
+        "body": "I develop and facilitate organizational change programs, from strategic design through implementation and adoption."
+      },
+      {
+        "title": "International Project Management",
+        "body": "I lead complex multinational projects, with experience spanning more than 50 countries."
+      },
+      {
+        "title": "Program Management",
+        "body": "I coordinate related projects, resources, stakeholders, dependencies and strategic deliverables."
+      },
+      {
+        "title": "Performance Management",
+        "body": "I establish systems that connect organizational objectives with measurable performance and corrective action."
+      },
+      {
+        "title": "KPI & OKR Framework Design",
+        "body": "I translate business objectives into performance indicators, targets, ownership and review processes."
+      },
+      {
+        "title": "RACI & RASCI Frameworks",
+        "body": "I design accountability matrices that clarify ownership and cross-functional collaboration."
+      },
+      {
+        "title": "Knowledge Management",
+        "body": "I develop structured knowledge resources, playbooks and reusable frameworks that support consistent execution."
+      },
+      {
+        "title": "Quality & Data Governance",
+        "body": "I coordinate quality-management practices, documented controls and data-management certification activities."
+      },
+      {
+        "title": "Marketing Strategy",
+        "body": "I develop marketing strategies based on customer needs, market intelligence and commercial objectives."
+      },
+      {
+        "title": "Brand Strategy",
+        "body": "I assess brand positioning, differentiation and customer perceptions to guide strategic brand decisions."
+      },
+      {
+        "title": "Product Development",
+        "body": "I develop market-led product concepts based on customer needs, segmentation and commercial potential."
+      },
+      {
+        "title": "Product Innovation",
+        "body": "I facilitate the development of new product and service ideas through research and creative workshops."
+      },
+      {
+        "title": "Product Portfolio Strategy",
+        "body": "I assess product and business-line opportunities against customer needs and market potential."
+      },
+      {
+        "title": "Public Relations Strategy",
+        "body": "I advise on communication and stakeholder-oriented approaches supporting business and marketing objectives."
+      },
+      {
+        "title": "SaaS Product Governance",
+        "body": "I assess customer feature requests against broader market demand, product strategy and business cases."
+      },
+      {
+        "title": "Product Roadmap Alignment",
+        "body": "I translate customer and partner requirements into structured priorities for product and technology teams."
+      },
+      {
+        "title": "Enterprise IoT Strategy",
+        "body": "I align connected technologies with enterprise customer objectives, operational requirements and commercial opportunities."
+      }
+    ],
+    "cases": [
+      "building-a-global-customer-success-growth-engine",
+      "designing-a-digital-growth-engine-for-a-premium-automotive-brand",
+      "from-contract-signature-to-revenue-realization",
+      "from-reporting-to-results-executive-governance-that-drives-execution",
+      "building-a-customer-centric-operating-model-for-an-international-airline",
+      "enterprise-customer-experience-transformation-in-the-airline-industry"
+    ]
+  },
+  {
+    "id": "EXP-06",
+    "title": "Executive leadership & people",
+    "visual": "D06",
+    "entries": [
+      {
+        "title": "Executive Leadership",
+        "body": "I lead multidisciplinary business functions, aligning people, resources and strategic priorities with business outcomes."
+      },
+      {
+        "title": "International Business Management",
+        "body": "I manage business initiatives across markets, cultures, global teams and complex stakeholder environments."
+      },
+      {
+        "title": "Sales Enablement",
+        "body": "I develop training, tools, insights and methodologies that improve the effectiveness of sales and account teams."
+      },
+      {
+        "title": "Creative Workshop Facilitation",
+        "body": "I facilitate workshops that generate, evaluate and develop new business, product and marketing ideas."
+      },
+      {
+        "title": "Global Team Leadership",
+        "body": "I lead internationally distributed teams, aligning performance, responsibilities and strategic direction."
+      },
+      {
+        "title": "Multicultural & Multilingual Collaboration",
+        "body": "I have worked across international teams, clients and partner ecosystems, including programs spanning more than 50 countries. I bring Romanian and English at native/bilingual level, Spanish at full professional proficiency and French at limited working proficiency."
+      },
+      {
+        "title": "Building Teams from Scratch",
+        "body": "I establish new teams and business functions, defining structure, roles, capabilities and management practices."
+      },
+      {
+        "title": "High-Performance Team Development",
+        "body": "I build accountability, continuous improvement and outcome-oriented working practices within teams."
+      },
+      {
+        "title": "Talent Acquisition & Organizational Growth",
+        "body": "I recruit and develop customer-facing professionals based on organizational needs and capability requirements."
+      },
+      {
+        "title": "Leadership Development",
+        "body": "I develop managerial capabilities in communication, delegation, feedback, coaching and team performance."
+      },
+      {
+        "title": "Executive Coaching & Mentoring",
+        "body": "I support professional development through structured feedback, coaching and practical guidance."
+      },
+      {
+        "title": "Competency Framework Design",
+        "body": "I define capabilities, responsibilities and performance expectations for specialist and leadership roles."
+      },
+      {
+        "title": "Corporate Training",
+        "body": "I design and deliver practical training programs addressing business and professional development needs."
+      },
+      {
+        "title": "Sales Training",
+        "body": "I develop consultative selling, commercial argumentation and client-management capabilities."
+      },
+      {
+        "title": "Negotiation & Persuasion Training",
+        "body": "I teach negotiation preparation, partnership-oriented strategies and effective persuasion techniques."
+      },
+      {
+        "title": "Presentation Skills Mastery",
+        "body": "I train professionals to structure and deliver clear, compelling and audience-oriented presentations."
+      },
+      {
+        "title": "Public Speaking",
+        "body": "I develop communication and presentation capabilities through practical exercises and storytelling techniques."
+      },
+      {
+        "title": "Business Communication",
+        "body": "I help professionals improve verbal, written and interpersonal communication in business environments."
+      },
+      {
+        "title": "Conflict Management",
+        "body": "I apply communication, feedback and facilitation techniques to address workplace and stakeholder disagreements."
+      },
+      {
+        "title": "Delegation & Feedback",
+        "body": "I develop managerial practices for effective delegation, constructive feedback and employee accountability."
+      },
+      {
+        "title": "Project & Time Management Training",
+        "body": "I develop practical capabilities for prioritizing tasks, organizing projects and managing professional workloads."
+      },
+      {
+        "title": "Academic Teaching",
+        "body": "I translate specialist business and research knowledge into structured educational programs."
+      },
+      {
+        "title": "Workshop Design & Facilitation",
+        "body": "I design interactive learning and problem-solving sessions built around real business situations."
+      },
+      {
+        "title": "Technical-to-Business Translation",
+        "body": "I connect engineers, data scientists, commercial teams and customers by translating technical complexity into business implications."
+      },
+      {
+        "title": "Pharmaceutical Commercial Capability Development",
+        "body": "I apply training and consultancy expertise in research, data literacy, customer orientation and commercial effectiveness."
+      }
+    ],
+    "cases": [
+      "building-a-global-customer-success-growth-engine",
+      "building-an-ai-first-customer-success-organization",
+      "from-reporting-to-results-executive-governance-that-drives-execution"
+    ]
+  },
+  {
+    "id": "EXP-07",
+    "title": "Applied AI & digital transformation",
+    "visual": "D07",
+    "entries": [
+      {
+        "title": "Enterprise SaaS Management",
+        "body": "I manage enterprise SaaS customer relationships, platform implementation, adoption and commercial value realization."
+      },
+      {
+        "title": "Enterprise Platform Implementation",
+        "body": "I lead or coordinate implementation programs involving customers, technical teams and business stakeholders."
+      },
+      {
+        "title": "Digital Platform Adoption",
+        "body": "I develop enablement and adoption approaches that help enterprise customers realize value from technology."
+      },
+      {
+        "title": "API Integration Governance",
+        "body": "I coordinate customer requirements, delivery dependencies and business expectations in platform-integration programs."
+      },
+      {
+        "title": "Digital Marketplace Solutions",
+        "body": "I work with marketplace platforms and their associated customer-experience and commercial requirements."
+      },
+      {
+        "title": "AI Business Strategy",
+        "body": "I develop AI strategies focused on business problems, customer value, operational efficiency and organizational adoption."
+      },
+      {
+        "title": "AI Transformation",
+        "body": "I identify how AI can reshape business functions, operating models and customer-facing activities."
+      },
+      {
+        "title": "Applied Artificial Intelligence",
+        "body": "I translate AI capabilities into practical business applications and actionable use cases."
+      },
+      {
+        "title": "Agentic AI Solutions",
+        "body": "I lead the business design and implementation coordination of AI agents supporting business and Customer Success workflows."
+      },
+      {
+        "title": "AI-Enabled Customer Success",
+        "body": "I apply AI to customer health, onboarding, adoption, risk management and customer engagement."
+      },
+      {
+        "title": "AI Workflow Automation",
+        "body": "I redesign repetitive business processes using AI and automation to improve consistency and release operational capacity."
+      },
+      {
+        "title": "AI Use-Case Development",
+        "body": "I identify, define and prioritize AI opportunities according to feasibility, business value and operational requirements."
+      },
+      {
+        "title": "AI-Powered Churn Prediction",
+        "body": "I develop AI-supported approaches to detecting customer risks and informing proactive interventions."
+      },
+      {
+        "title": "AI-Driven Customer Intelligence",
+        "body": "I combine customer, operational and commercial information with AI-supported insight generation."
+      },
+      {
+        "title": "AI-Powered Text Analytics",
+        "body": "I apply AI capabilities to the interpretation and categorization of unstructured customer feedback."
+      },
+      {
+        "title": "Machine Learning Business Applications",
+        "body": "I work with machine learning capabilities in research, automated coding and customer analytics."
+      },
+      {
+        "title": "Conversational AI & Chatbots",
+        "body": "I integrate conversational AI into customer experience and service ecosystems from a business perspective."
+      },
+      {
+        "title": "AI-Enabled Reporting",
+        "body": "I design approaches to automate business reporting, insight generation and executive information delivery."
+      },
+      {
+        "title": "AI Adoption & Change Management",
+        "body": "I align people, business processes and technology to support the practical adoption of AI capabilities."
+      },
+      {
+        "title": "AI-Enabled Service Operations",
+        "body": "I develop and coordinate use cases involving incident intake, ticket management and service-support automation."
+      },
+      {
+        "title": "AI Business Value Assessment",
+        "body": "I evaluate AI initiatives against anticipated efficiency, customer outcomes, scalability and commercial benefits."
+      }
+    ],
+    "cases": [
+      "building-an-ai-first-customer-success-organization",
+      "ai-powered-customer-intelligence-and-contact-centre-transformation",
+      "from-customer-feedback-to-commercial-intelligence-applied-ai-in-pharmaceuticals"
+    ]
+  },
+  {
+    "id": "EXP-08",
+    "title": "Business intelligence & consulting",
+    "visual": "D08",
+    "entries": [
+      {
+        "title": "Business Case Development",
+        "body": "I build evidence-based business cases to support commercial decisions, investments and transformation initiatives."
+      },
+      {
+        "title": "Management Consulting",
+        "body": "I advise organizations on strategy, customer management, commercial performance and organizational effectiveness."
+      },
+      {
+        "title": "Strategic Business Diagnostics",
+        "body": "I identify underlying business problems by combining stakeholder perspectives, research and operational evidence."
+      },
+      {
+        "title": "Root Cause Analysis (RCA)",
+        "body": "I lead cross-functional investigations and improvement planning to address recurring business and service problems."
+      },
+      {
+        "title": "Market Research Strategy",
+        "body": "I design research programs that answer strategic business questions and inform commercial decisions."
+      },
+      {
+        "title": "Quantitative Research",
+        "body": "I develop research methodologies, questionnaires, measurement systems and analytical approaches."
+      },
+      {
+        "title": "Qualitative Research",
+        "body": "I use qualitative research approaches to explore customer motivations, perceptions and unmet needs."
+      },
+      {
+        "title": "Research Design",
+        "body": "I translate business objectives into structured research methodologies and actionable analytical outputs."
+      },
+      {
+        "title": "Market Intelligence",
+        "body": "I analyze market developments, customer behavior, competitive dynamics and business opportunities."
+      },
+      {
+        "title": "Business Intelligence",
+        "body": "I transform customer, commercial and operational data into meaningful insights for management decisions."
+      },
+      {
+        "title": "Consumer Insights",
+        "body": "I identify the attitudes, motivations and behaviors that shape consumer choices and commercial opportunities."
+      },
+      {
+        "title": "Customer Segmentation",
+        "body": "I identify differentiated customer groups based on their needs, behavior and commercial characteristics."
+      },
+      {
+        "title": "Competitive Intelligence",
+        "body": "I assess competitors, positioning, market dynamics and potential strategic responses."
+      },
+      {
+        "title": "Market Sizing",
+        "body": "I design research and analytical approaches to estimate market potential and commercial opportunities."
+      },
+      {
+        "title": "Demand Analysis",
+        "body": "I evaluate customer needs, purchasing intentions and potential demand for products and services."
+      },
+      {
+        "title": "Predictive Customer Analytics",
+        "body": "I use behavioral and operational signals to support forward-looking assessments of customer health and risk."
+      },
+      {
+        "title": "Business Impact Analysis",
+        "body": "I evaluate the relationship between business initiatives, operational performance and customer or financial outcomes."
+      },
+      {
+        "title": "Data Visualization & Executive Dashboards",
+        "body": "I define reporting and dashboard requirements that make complex business information accessible and actionable."
+      },
+      {
+        "title": "Data-Driven Decision-Making",
+        "body": "I use analytical evidence to challenge assumptions, prioritize investments and support executive decisions."
+      },
+      {
+        "title": "Controlled Experimentation & A/B Testing",
+        "body": "I apply research and experimentation principles to evaluate alternatives and interpret their business implications."
+      },
+      {
+        "title": "Omnibus Research",
+        "body": "I manage multi-client survey programs that generate market and consumer intelligence efficiently."
+      },
+      {
+        "title": "Research Program Management",
+        "body": "I coordinate complex national and international research programs, methodologies and client deliverables."
+      },
+      {
+        "title": "Brand Research & Tracking",
+        "body": "I design research approaches that measure brand awareness, perception and market performance."
+      },
+      {
+        "title": "Product Concept Testing",
+        "body": "I evaluate proposed concepts and customer reactions before commercial development or launch decisions."
+      },
+      {
+        "title": "Media Research & Strategy",
+        "body": "I apply audience, advertising and media intelligence to commercial and marketing decisions."
+      },
+      {
+        "title": "Advertising Effectiveness Research",
+        "body": "I evaluate advertising concepts and effectiveness using structured research methodologies."
+      },
+      {
+        "title": "Acquisition Opportunity Assessment",
+        "body": "I evaluate potential business acquisitions through market research, commercial analysis and business planning."
+      },
+      {
+        "title": "Network Observability",
+        "body": "I connect network-monitoring and analytics capabilities with customer intelligence, service improvement and commercial opportunities."
+      },
+      {
+        "title": "Pharmaceutical Product Launch Research",
+        "body": "I evaluate market opportunities, healthcare stakeholder requirements and commercial barriers relevant to product launches."
+      },
+      {
+        "title": "HCP Research & Segmentation",
+        "body": "I work with research approaches designed to understand healthcare professional needs, attitudes and behaviors."
+      },
+      {
+        "title": "Pharmacy Channel Intelligence",
+        "body": "I develop research and customer-feedback solutions supporting pharmaceutical relationships with pharmacies."
+      },
+      {
+        "title": "Patient Journey Research",
+        "body": "I contribute to research and consulting approaches exploring patient needs and healthcare journeys."
+      },
+      {
+        "title": "Pharmaceutical Market Research",
+        "body": "I apply qualitative and quantitative methodologies to pharmaceutical markets, products and customer groups."
+      },
+      {
+        "title": "Pharmaceutical Communication Research",
+        "body": "I evaluate communication concepts and commercial messages among healthcare-related audiences."
+      }
+    ],
+    "cases": [
+      "turning-iot-intelligence-into-commercial-advantage",
+      "ai-powered-customer-intelligence-and-contact-centre-transformation",
+      "turning-global-customer-intelligence-into-a-commercial-growth-platform",
+      "turning-customer-intelligence-into-recurring-revenue-growth",
+      "from-customer-feedback-to-commercial-intelligence-applied-ai-in-pharmaceuticals"
+    ]
+  }
+]

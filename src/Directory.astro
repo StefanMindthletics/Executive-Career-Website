@@ -1,0 +1,26 @@
+---
+import Visual from './Visual.astro';
+const {items,cases,base}=Astro.props;
+---
+<nav class="jump" aria-label="Jump to group">{items.map(group=><a href={'#'+group.id}>{group.title}</a>)}</nav>
+{items.map(group=><section class="group" id={group.id}>
+ <h2>{group.title}</h2>
+ <div class="group-body">
+  <aside>
+   <Visual id={group.visual}/>
+   {group.visual==='housing' && <Visual id="finance"/>}
+  </aside>
+  <div>
+   {group.entries.map(e=><details id={e.id}>
+    <summary>{e.title}</summary>
+    {e.parts?e.parts.map(part=><div><h3>{part.title}</h3><small>{part.meta}</small><p>{part.body}</p></div>):<p>{e.body}</p>}
+   </details>)}
+   {group.cases.map(slug=><a class="related" href={base+slug+'/'}>{cases.find(c=>c.slug===slug).title} →</a>)}
+   <a class="related" href="#main">Back to top ↑</a>
+  </div>
+ </div>
+ {['EXP-02','EXP-03'].includes(group.id) && <details class="extended">
+  <summary>{group.id==='EXP-02'?'From opportunity to expansion':'Customer lifecycle'}</summary>
+  <Visual id={group.id==='EXP-02'?'commercial':'lifecycle'}/>
+ </details>}
+</section>)}

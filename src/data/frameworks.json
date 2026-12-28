@@ -1,0 +1,16 @@
+{
+  "value": "If customers struggle to activate a service, fixing onboarding may be a better investment than selling more features.",
+  "principles": "Before funding a change, agree what the customer should notice and who will check whether it happened.",
+  "D01": "If the customer and the partner define success differently, settle that question before asking either side to invest.",
+  "D02": "A buyer may want the solution at a price that makes delivery unprofitable. At that point, revisit the scope or decline the work.",
+  "D03": "Regular use is encouraging. Before renewal, ask the customer which result would justify another year.",
+  "D04": "A refund can settle one complaint. Track whether the same problem keeps bringing other customers back.",
+  "D05": "Ask a team what it will do differently on Monday. If the answer is unclear, the strategy still needs an operating decision.",
+  "D06": "If the person responsible for delivery cannot authorize a change, name the person who can and agree when to escalate.",
+  "D07": "Even a predictable task can carry serious consequences. Consider the cost of a wrong decision before allowing automation.",
+  "D08": "Before commissioning research, ask which finding would lead the team to change course.",
+  "oversight": "If the pilot saves time but misses sensitive cases, pause expansion and revise the review process.",
+  "commercial": "A contract records a commitment. Finance still needs to check what the team delivered, when it can recognize revenue and what delivery cost.",
+  "lifecycle": "At the first review, ask the customer what has changed since launch. Use the answer to decide whether to fix adoption or explore further work.",
+  "finance": "A household may be able to afford a mortgage and still have gaps in insurance coverage. Each question needs its own assessment."
+}
