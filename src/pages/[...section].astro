@@ -1,25 +1,36 @@
 ---
-import Arrow from "../Arrow.astro";
-import '@fontsource-variable/newsreader/index.css';
+import Article from '../Article.astro';
+import Arrow from '../Arrow.astro';
+import '@fontsource-variable/source-serif-4/index.css';
 import '@fontsource-variable/manrope/index.css';
 import '../style.css';
-import Landscape from '../Landscape.astro';
+import Visual from '../Visual.astro';
+import Introduction from '../Introduction.astro';
 import site from '../data/site.json';
+import home from '../data/home.json';
+import cases from '../data/case-studies.json';
+import Directory from '../Directory.astro';
+import Browse from '../Browse.astro';
+import capabilities from '../data/capabilities.html?raw';
+import flow from '../data/flow.html?raw';
 
 export function getStaticPaths() {
-  return site.sections.map(({slug}, index)=>({params:{section:slug || undefined},props:{index}}));
+  const pages=site.sections.map(({slug}, index)=>({params:{section:slug || undefined},props:{index}}));
+  const index=site.sections.findIndex(s=>s.slug==='case-studies');
+  return [...pages,...cases.map(study=>({params:{section:'case-studies/'+study.slug},props:{index,study}}))];
 }
-const {index}=Astro.props;
+const {index,study}=Astro.props;
 const {name,sections,approved}=site;
+if(approved && !site.visualsApproved) throw Error('Visuals are private until cleared for publication');
 const current=sections[index];
 const url=({slug})=>import.meta.env.BASE_URL+(slug?slug+'/':'');
 const files=import.meta.glob('../data/*.json',{eager:true,import:'default'});
 const items=index?files['../data/'+current.slug+'.json']:[];
-const number=i=>String(i).padStart(2,'0');
 const next=sections[(index+1)%sections.length];
-if (approved && index && !items.some(item=>item.title?.trim() && item.body?.trim())) {
-  throw Error('Missing content for '+current.title);
-}
+const base=url({slug:'case-studies'});
+const bodies=import.meta.glob('../data/cases/*.html',{query:'?raw',eager:true,import:'default'});
+const insights=current.slug==="insights";
+const title=study?.title || current.title;
 ---
 <!doctype html>
 <html lang="en">
@@ -27,44 +38,89 @@ if (approved && index && !items.some(item=>item.title?.trim() && item.body?.trim
  <meta charset="utf-8"/>
  <meta name="viewport" content="width=device-width, initial-scale=1"/>
  {!approved && <meta name="robots" content="noindex,nofollow"/>}
- <title>{index?current.title+' | '+name:name+' | Executive Portfolio'}</title>
+ <meta name="description" content={insights ? title+" — Before Adding Another AI Tool, Decide What Your Customer Team Must Improve" : title+" — "+name+" · "+files["../data/introductions.json"].home.intro}/>
+ <title>{index?title+' | '+name:name+' | Executive Portfolio'}</title>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar">
- <a class="brand" href={url(sections[0])} aria-label={name+' home'}>S<span>G</span>A</a>
+ <a class="brand" href={url(sections[0])} aria-label={name+' home'}>{name}</a>
  <button aria-controls="menu" aria-expanded="false">Menu ☰</button>
- <nav id="menu">{sections.map((s,i)=><a href={url(s)} aria-current={index===i?'page':undefined}>{s.nav}{i===8 && <Arrow/>}</a>)}</nav>
+ <nav id="menu">{sections.map((s,i)=><a href={url(s)} aria-current={index===i?'page':undefined}>{s.nav}</a>)}</nav>
 </div></header>
-<main>
- <div class:list={['hero',{inner:index>0}]}>
-  <Landscape/>
-  <div class="wrap intro">
-   <div class="label">{index ? 'Portfolio / '+number(index) : 'Executive Portfolio'}</div>
-   <h1>{index?current.title:name}</h1>
-   {!index && <div class="actions">
-    <a class="primary" href={url(sections[1])}>Executive Profile <span>→</span></a>
-    <a href={url(sections[8])}>Get in Touch <span><Arrow/></span></a>
-   </div>}
+<main id="main">
+ {study ? <div class="wrap content reading">
+   <a href={base}>← All case studies</a>
+   <Visual id={study.figure}/>
+   <Fragment set:html={bodies['../data/cases/'+study.slug+'.html']}/>
+   <a class="next" href={base}>← All case studies</a>
+ </div> : insights ? <div class="wrap content">
+  <Article label={current.title}/>
+  <a class="next" href={url(next)}>Next &nbsp; / &nbsp; {next.title} →</a>
+ </div> : <>
+ <Introduction section={current}/>
+ {index===0 ? <>
+ <Fragment set:html={capabilities}/>
+ <section class="dark">
+  <div class="wrap impact">
+   <h2>Selected business impact</h2>
+   <Visual id="bridge"/>
+   {cases.filter(c=>['OP01','AV03'].includes(c.figure)).map(c=>
+    <a href={base+c.slug+'/'}>
+     <small>Case study</small><h3>{c.title}</h3>
+     <p class="impact-note"><strong>{c.status}</strong> {c.summary}</p>
+    </a>)}
   </div>
- </div>
- {index===0 ? <section class="directory">
+ </section>
+ <section class="wrap mandates">
+  <h2>{home.headline}</h2><p>{home.themes}</p>
+  <Visual id="value"/>
+  <div>{home.paths.map(path=><a href={base+path.slug+'/'}>{path.title} →</a>)}</div>
+ </section>
+ <section class="directory">
   <div class="wrap">
    <div class="label">Explore the portfolio</div>
    <div class="grid">{sections.slice(1).map((s,i)=>
-    <a href={url(s)}><small>{number(i+1)}</small><span>{s.title}</span><b><Arrow/></b></a>)}</div>
+    <a href={url(s)}><small>{String(i+1).padStart(2,'0')}</small><span>{s.title}</span><b><Arrow/></b></a>)}</div>
   </div>
- </section> : <section class="wrap content">
-  {items.length ? items.map(item=><article>
+ </section></> : <section class:list={['wrap','content',current.slug]}>
+  {current.slug==='applied-ai' && <Fragment set:html={flow}/>}
+  {current.slug==='contact'?<>
+    <section class="entry">
+      <div><h2>{name}</h2></div>
+      <div>
+        <p>{items.intro}</p>
+        <a href={items.linkedin}>{items.linkText} <Arrow/></a>
+      </div>
+    </section>
+    <section class="entry">
+      <div><h2>Recruiter resources</h2></div>
+      <div>
+        {items.resources.map(slug=>{
+          const section=sections.find(s=>s.slug===slug);
+          return <a href={url(section)}>{section.title} <Arrow/></a>;
+        })}
+      </div>
+    </section>
+  </>:current.slug==='case-studies'?<Browse cases={cases} base={base}/>:
+    items[0].entries?<Directory items={items} cases={cases} base={base}/>:items.map((item,i)=><article class="entry">
+   <div>
    {item.meta && <small>{item.meta}</small>}
-   <h2>{item.title}</h2><p>{item.body}</p>
-   {item.url && <a href={item.url}>{item.linkText || 'Read more'} <Arrow/></a>}
-  </article>) : <article><small>Temporary placeholder</small><p>{current.title} content is awaiting approval.</p></article>}
+   <h2>{item.title}</h2>
+   {current.slug==='profile' && i===1 && <Visual id="workshop"/>}
+   </div><div><p>{item.body}</p>
+   {current.slug==='profile' && i===2 && <Visual id="principles"/>}
+   {current.slug==='applied-ai' && i===items.length-1 && <Visual id="oversight"/>}
+   {item.cases.map(slug=><a class="related" href={base+slug+'/'}>{cases.find(c=>c.slug===slug).title} →</a>)}
+   {item.url && <a href={item.url}>{item.linkText} <Arrow/></a>}
+  </div></article>)}
   <a class="next" href={url(next)}>Next &nbsp; / &nbsp; {next.title} →</a>
  </section>}
+</>}
 </main>
 <footer class="wrap">© {name} {!approved && <span>Draft portfolio · Pending approval</span>}</footer>
 <script>
- const button=document.querySelector('button')!;
+ const button=document.querySelector('header button')!;
  function toggle(open:boolean){
    button.setAttribute('aria-expanded',String(open));
    button.textContent=open?'Close ×':'Menu ☰';

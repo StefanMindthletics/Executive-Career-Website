@@ -1,0 +1,23 @@
+---
+import Visual from './Visual.astro';
+import copy from './data/introductions.json';
+const {section}=Astro.props;
+const key=section.slug;
+const {title,intro}=copy[key||'home'];
+const base=import.meta.env.BASE_URL;
+---
+<div class:list={['intro',key || 'home',{'dark':key==='applied-ai'}]}>
+ <div class="wrap lead">
+  <div>
+   {key && title!==section.title && <small>{section.title}</small>}
+   <h1>{title}</h1>
+   {intro && key!=='case-studies' && <p>{intro}</p>}
+   {!key && <div class="actions">
+     <a class="primary" href={base+'profile/'}>Executive profile</a>
+     <a href={base+'case-studies/'}>Business impact</a>
+   </div>}
+  </div>
+  {key==='case-studies' && <p>{intro}</p>}
+  {(!key || key==='profile') && <Visual id="portrait"/>}
+ </div>
+</div>

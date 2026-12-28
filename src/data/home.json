@@ -1,0 +1,30 @@
+{
+  "headline": "Grow the business. Protect recurring revenue. Transform how value is delivered.",
+  "themes": "Business growth · Commercial excellence · Executive leadership · Applied AI · Customer-centric transformation",
+  "paths": [
+    {
+      "title": "Global Accounts & Partnerships",
+      "slug": "turning-global-customer-intelligence-into-a-commercial-growth-platform"
+    },
+    {
+      "title": "Business Development & Commercial Excellence",
+      "slug": "developing-a-strategic-enterprise-saas-and-consulting-opportunity-in-aviation"
+    },
+    {
+      "title": "Customer & Partner Success",
+      "slug": "building-a-global-customer-success-growth-engine"
+    },
+    {
+      "title": "Applied AI & Automation",
+      "slug": "building-an-ai-first-customer-success-organization"
+    },
+    {
+      "title": "CX & Customer Excellence",
+      "slug": "enterprise-customer-experience-transformation-in-the-airline-industry"
+    },
+    {
+      "title": "Transformation & Executive Leadership",
+      "slug": "from-reporting-to-results-executive-governance-that-drives-execution"
+    }
+  ]
+}

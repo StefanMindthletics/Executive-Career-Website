@@ -1,1 +1,341 @@
-[]
+[
+  {
+    "id": "FAM-01",
+    "title": "Technology & connectivity",
+    "visual": "network",
+    "entries": [
+      {
+        "title": "Enterprise technology, SaaS",
+        "id": "IND-01",
+        "parts": [
+          {
+            "title": "Turn technology adoption into recurring revenue",
+            "meta": "Executive operating experience",
+            "body": "I lead customer-facing enterprise technology organizations across the lifecycle, from opportunity shaping and integration to adoption, renewal and expansion. At Kantar I led enterprise CX SaaS engagements that combined software, consulting, implementation and research. At Aeris I turned those customer success capabilities into global operating responsibility for a connected-technology business, including AI-enabled workflows and recurring revenue. The next sector examines IoT and operator ecosystems in greater depth."
+          }
+        ]
+      },
+      {
+        "title": "IoT, Telecommunications & satellite connectivity",
+        "id": "IND-02",
+        "parts": [
+          {
+            "title": "Align operator ecosystems around shared growth and service quality",
+            "meta": "Executive operating experience",
+            "body": "I manage the intersection of operators, enterprise customers and technology delivery. In global cellular IoT and telecommunications, I align commercial priorities, network performance, service governance and customer outcomes across CSP and MNO partnerships. My experience includes partner success plans, executive escalation, service quality, connectivity commercialization and 5G/eSIM enablement, supported by customer intelligence and AI-assisted operations. Prior market research and satellite-connectivity assignments extend my telecom perspective."
+          }
+        ]
+      }
+    ],
+    "cases": [
+      "building-a-global-customer-success-growth-engine",
+      "building-an-ai-first-customer-success-organization",
+      "from-contract-signature-to-revenue-realization",
+      "from-reporting-to-results-executive-governance-that-drives-execution",
+      "turning-iot-intelligence-into-commercial-advantage",
+      "from-reactive-operations-to-proactive-service-assurance",
+      "turning-customer-intelligence-into-recurring-revenue-growth"
+    ]
+  },
+  {
+    "id": "FAM-02",
+    "title": "Automotive",
+    "visual": "auto",
+    "entries": [
+      {
+        "title": "Automotive & mobility",
+        "id": "IND-03",
+        "parts": [
+          {
+            "title": "Connect industrial customer intelligence, digital growth and connected vehicles",
+            "meta": "Deep multi-career experience",
+            "body": "Automotive is one of my longest-standing industries. I built an automotive research and account-management practice at GfK, led multinational customer experience and commercial engagements at Kantar, and now work with connected-vehicle ecosystems through Aeris. My expertise spans OEM and dealer journeys, brand and product positioning, customer intelligence, aftersales economics, digital conversion and customer success in connectivity programs."
+          }
+        ]
+      }
+    ],
+    "cases": [
+      "designing-a-digital-growth-engine-for-a-premium-automotive-brand",
+      "turning-global-customer-intelligence-into-a-commercial-growth-platform"
+    ]
+  },
+  {
+    "id": "FAM-03",
+    "title": "Travel & Hospitality",
+    "visual": "airline",
+    "entries": [
+      {
+        "title": "Aviation & airlines",
+        "id": "IND-04",
+        "parts": [
+          {
+            "title": "Make the passenger journey a commercial and operational asset",
+            "meta": "Deep consulting and implementation experience",
+            "body": "I have led international airline CX transformation and enterprise SaaS engagements covering booking, the passenger journey, in-flight experience and customer support. I connect feedback and operational data to decision-making, service recovery, loyalty, direct-channel growth and cost-to-serve. My contribution extends from consultative selling and partner solution design to platform implementation, organizational change and AI-enabled contact-centre intelligence."
+          }
+        ]
+      },
+      {
+        "title": "Airports & airport services",
+        "id": "IND-05",
+        "parts": [
+          {
+            "title": "Translate passenger insight into coordinated service priorities",
+            "meta": "Documented solution design; adjacent implementation context",
+            "body": "I bring airline and airport ecosystem consulting experience, with a focus on understanding passenger friction across check-in, security, baggage, transfers and the airport environment. I design measurement and service-quality approaches that help operators and partners distinguish perception from observed execution and prioritize improvements."
+          }
+        ]
+      },
+      {
+        "title": "Travel, tourism & hospitality",
+        "id": "IND-06",
+        "parts": [
+          {
+            "title": "Make guest intelligence commercially actionable",
+            "meta": "Consulting, delivered work and discovery",
+            "body": "I help hospitality and travel businesses understand their guests across brands, properties, channels and segments. My approach combines customer journeys, e-reputation, experience analytics and commercial value models to identify where service improvements can strengthen guest loyalty, direct-channel performance and operational priorities."
+          }
+        ]
+      }
+    ],
+    "cases": [
+      "ai-powered-customer-intelligence-and-contact-centre-transformation",
+      "building-a-customer-centric-operating-model-for-an-international-airline",
+      "enterprise-customer-experience-transformation-in-the-airline-industry",
+      "developing-a-strategic-enterprise-saas-and-consulting-opportunity-in-aviation"
+    ]
+  },
+  {
+    "id": "FAM-04",
+    "title": "Pharmaceuticals & healthcare",
+    "visual": "pharmacy",
+    "entries": [
+      {
+        "title": "Pharmaceuticals & healthcare",
+        "id": "IND-07",
+        "parts": [
+          {
+            "title": "Pharmaceutical commercial excellence and stakeholder insight",
+            "meta": "Deep commercial consulting and customer excellence",
+            "body": "I combine pharmaceutical market research, commercial excellence and customer intelligence with healthcare-relevant service and technology expertise. My work spans pharmacy-channel Voice of Customer, healthcare professional segmentation, product and launch research, communication testing, commercial capability development and enterprise CX technology. I help organizations understand stakeholder needs, improve engagement and translate feedback into accountable action. My healthcare exposure includes patient-oriented research design and connected-technology customer success; the focus is business and experience improvement, not clinical or regulatory responsibility."
+          },
+          {
+            "title": "Apply customer intelligence to healthcare stakeholder experience",
+            "meta": "Adjacent healthcare experience and transferable capabilities",
+            "body": "My healthcare experience is grounded in pharmaceutical stakeholder research, customer-centric transformation and enterprise technology. I bring methods for understanding service journeys, access friction, communication and operational feedback, including patient-oriented research design and connected-technology customer success. The focus is business and experience improvement, not clinical care."
+          }
+        ]
+      }
+    ],
+    "cases": [
+      "from-customer-feedback-to-commercial-intelligence-applied-ai-in-pharmaceuticals"
+    ]
+  },
+  {
+    "id": "FAM-05",
+    "title": "FMCG & Retail",
+    "visual": "retail",
+    "entries": [
+      {
+        "title": "FMCG & consumer goods",
+        "id": "IND-08",
+        "parts": [
+          {
+            "title": "Translate consumer insight into profitable brand and product choices",
+            "meta": "Deep research, brand and innovation experience",
+            "body": "My consumer-goods work combines market intelligence, brand strategy, communication effectiveness, product innovation and commercial consultancy. I have supported brands from early consumer understanding and segmentation to positioning, concept testing, portfolio choices and in-market performance assessment. I use research to improve the quality of commercial decisions, not simply produce insight reports."
+          }
+        ]
+      },
+      {
+        "title": "Retail, travel retail & e-commerce",
+        "id": "IND-09",
+        "parts": [
+          {
+            "title": "Connect customer experience to conversion, basket value and repeat purchase",
+            "meta": "Deep commercial and consulting experience",
+            "body": "I work across physical, travel and digital retail, combining customer intelligence, customer journey design, platform-enabled measurement, service improvement and commercial strategy. I have supported multinational CX programs, marketplace solution design, brand positioning and usability research, with a focus on linking experience decisions to conversion, loyalty and operating priorities."
+          }
+        ]
+      }
+    ],
+    "cases": []
+  },
+  {
+    "id": "FAM-06",
+    "title": "Energy, utilities, oil & gas",
+    "visual": "energy",
+    "entries": [
+      {
+        "title": "Energy, utilities, oil & gas",
+        "id": "IND-10",
+        "parts": [
+          {
+            "title": "Energy and utility customer excellence",
+            "meta": "Consulting and solution design; candidate-reported delivery",
+            "body": "I help energy businesses connect customer experience, lifecycle management and stakeholder intelligence with commercial objectives. My work spans utility segmentation, onboarding and contact-centre journeys, churn insight, measurement design and business-case development, together with oil and gas brand, reputation and commercial research. I bring enterprise IoT customer success expertise relevant to connected energy use cases, with a focus on evidence-led business decisions rather than technical energy operations."
+          },
+          {
+            "title": "Use stakeholder intelligence to inform brand, reputation and commercial decisions",
+            "meta": "Documented historical research and consultancy",
+            "body": "My oil and gas experience combines stakeholder and brand research, commercial marketing consultancy and capability building. I help translate customer and public perceptions into clearer reputation, positioning and communication decisions while recognizing the importance of community trust and business context."
+          }
+        ]
+      }
+    ],
+    "cases": []
+  },
+  {
+    "id": "FAM-07",
+    "title": "Financial services",
+    "visual": "housing",
+    "entries": [
+      {
+        "title": "Banking & financial services",
+        "id": "IND-11",
+        "parts": [
+          {
+            "title": "Design propositions around customer needs and commercial viability",
+            "meta": "Research, product innovation and capability development",
+            "body": "My financial-services experience is rooted in market research, customer needs analysis, product proposition development and commercial consultancy. I have helped translate segmentation and consumer evidence into product and communication choices, supported by practical training in consultative selling and customer-focused decision-making."
+          }
+        ]
+      },
+      {
+        "title": "Insurance",
+        "id": "IND-12",
+        "parts": [
+          {
+            "title": "Make customer and market evidence useful for proposition and communication choices",
+            "meta": "Research and proposal experience",
+            "body": "I bring insurance-sector exposure through consumer research, market intelligence and commercial research design. My customer experience and service measurement methods are transferable to onboarding, policy servicing and claims journeys, where trust and clear communication are critical."
+          }
+        ]
+      }
+    ],
+    "cases": []
+  },
+  {
+    "id": "FAM-08",
+    "title": "Media & Advertising",
+    "visual": "media",
+    "entries": [
+      {
+        "title": "Media, publishing & digital content",
+        "id": "IND-13",
+        "parts": [
+          {
+            "title": "Build growth propositions from audience and advertiser economics",
+            "meta": "Direct strategy and business development leadership",
+            "body": "I have direct operating experience in publishing and media strategy, including new business planning, product launches, audience intelligence, commercial sales enablement, acquisition assessment and multi-function leadership. I connect reader needs and advertiser value with business plans, commercial propositions and investment decisions."
+          }
+        ]
+      },
+      {
+        "title": "Advertising, marketing & communications services",
+        "id": "IND-14",
+        "parts": [
+          {
+            "title": "Make commercial strategy and insight work together",
+            "meta": "Direct agency leadership and advisory",
+            "body": "I have led business development, marketing strategy and client service in an agency environment, combining research methodology, commercial planning, consultative sales and client communication. My approach connects brand, consumer and market evidence with the practical decisions that determine value for both the client and the agency."
+          }
+        ]
+      }
+    ],
+    "cases": []
+  },
+  {
+    "id": "FAM-09",
+    "title": "Real estate & Construction",
+    "visual": "construction",
+    "entries": [
+      {
+        "title": "Real estate",
+        "id": "IND-15",
+        "parts": [
+          {
+            "title": "Build property concepts from customer demand rather than assumptions",
+            "meta": "Direct product-management experience",
+            "body": "I have direct real-estate product strategy experience, developing residential concepts from buyer segmentation, housing needs, location preferences and market analysis. I bring a structured approach to defining propositions, validating demand and translating insight into development and commercial decisions."
+          }
+        ]
+      },
+      {
+        "title": "Construction & built environment",
+        "id": "IND-16",
+        "parts": [
+          {
+            "title": "Contribute customer-led product definition to development decisions",
+            "meta": "Adjacent direct exposure through property development",
+            "body": "My construction-sector exposure comes through residential development and product management, defining what should be built from buyer needs and market evidence. I bring customer requirements, product positioning, stakeholder alignment and project-governance capabilities relevant to the commercial side of development."
+          }
+        ]
+      }
+    ],
+    "cases": []
+  },
+  {
+    "id": "FAM-10",
+    "title": "Business services & additional industries",
+    "visual": "freight",
+    "entries": [
+      {
+        "title": "Transportation & logistics",
+        "id": "IND-17",
+        "parts": [
+          {
+            "title": "Connect fleet technology adoption with operational customer value",
+            "meta": "Enterprise technology customer-success exposure",
+            "body": "I work with connected-technology customers and partners whose performance depends on reliable devices, fleet visibility and service continuity. My contribution is to align IoT adoption, service quality, onboarding, risk management and customer value with commercial relationships, drawing on global Customer Success and operational governance."
+          }
+        ]
+      },
+      {
+        "title": "Professional & business services",
+        "id": "IND-18",
+        "parts": [
+          {
+            "title": "Win complex work, deliver it well and build enduring client value",
+            "meta": "Deep direct commercial and delivery leadership",
+            "body": "I bring more than two decades of consulting, research, commercial development and professional-services experience, from client discovery and complex tenders through delivery, governance, adoption and account expansion. I combine executive stakeholder management, team building, analytical problem-solving, commercial discipline and technology-enabled transformation."
+          }
+        ]
+      },
+      {
+        "title": "Education, training & organizational capability",
+        "id": "IND-19",
+        "parts": [
+          {
+            "title": "Build the skills that turn strategy into repeatable execution",
+            "meta": "Direct teaching and commercial training experience",
+            "body": "I have direct experience in capability development, corporate training and academic teaching. I design learning around the work people need to perform: commercial communication, consultative selling, market research, customer orientation and leadership. I apply the same principles to global customer teams and client transformation programs."
+          }
+        ]
+      },
+      {
+        "title": "Sustainability, circular economy & packaging",
+        "id": "IND-20",
+        "parts": [
+          {
+            "title": "Understand B2B service relationships across a circular-economy ecosystem",
+            "meta": "Documented consulting proposal",
+            "body": "I have developed a research and customer excellence proposition for a packaging and sustainability stakeholder organization, applying B2B segmentation, relationship measurement and service improvement methods to a complex multi-industry ecosystem."
+          }
+        ]
+      },
+      {
+        "title": "Agriculture & agribusiness",
+        "id": "IND-21",
+        "parts": [
+          {
+            "title": "Use customer insight to test B2B propositions with farming stakeholders",
+            "meta": "Documented proposal exposure",
+            "body": "I have applied commercial research and proposition-testing expertise to an agricultural business context. This includes developing an approach to understand the views of farm decision-makers and evaluate how a concept might support partner engagement."
+          }
+        ]
+      }
+    ],
+    "cases": []
+  }
+]

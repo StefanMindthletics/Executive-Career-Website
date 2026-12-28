@@ -1,0 +1,38 @@
+{
+  "home": {
+    "title": "Turning strategy into sustainable business growth.",
+    "intro": "Global Account, Customer Success, Applied AI, CX & Transformation Executive"
+  },
+  "profile": {
+    "title": "Leadership across markets and industries",
+    "intro": "I started in market research. Today I lead global Customer & Partner Success at Aeris, working with enterprise customers and mobile operators."
+  },
+  "career": {
+    "title": "Career & Achievements",
+    "intro": "My work has taken me from designing research studies to negotiating enterprise contracts and leading global customer teams. Several roles overlapped."
+  },
+  "expertise": {
+    "title": "Professional Expertise",
+    "intro": "Choose a business question, explore the skills behind it and see how I applied them in practice."
+  },
+  "industries": {
+    "title": "Industry Experience",
+    "intro": "My role varies by sector. I’ve led operations in some, advised clients in others and developed proposals in others. Open a sector to see the scope of my work."
+  },
+  "applied-ai": {
+    "title": "Applied AI, grounded in business value",
+    "intro": "When an AI system flags a customer problem, who checks the evidence? Who can act on it? And how will we know whether the customer is better off?"
+  },
+  "case-studies": {
+    "title": "From strategy to business impact",
+    "intro": "Each case follows a decision through to delivery. The notes below distinguish what happened from what the team aimed to achieve or estimated."
+  },
+  "insights": {
+    "title": "Insights & Articles",
+    "intro": ""
+  },
+  "contact": {
+    "title": "Contact",
+    "intro": ""
+  }
+}

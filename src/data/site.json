@@ -1,6 +1,7 @@
 {
   "name": "Stefan Gabriel Andrei",
   "approved": false,
+  "visualsApproved": false,
   "sections": [
     {"slug":"","title":"Home","nav":"Home"},
     {"slug":"profile","title":"Executive Profile","nav":"Profile"},
@@ -9,7 +10,7 @@
     {"slug":"industries","title":"Industry Experience","nav":"Industries"},
     {"slug":"applied-ai","title":"Applied AI","nav":"Applied AI"},
     {"slug":"case-studies","title":"Case Studies","nav":"Case Studies"},
-    {"slug":"insights","title":"Insights & Articles","nav":"Insights"},
+    {"slug":"insights","title":"Insights & Articles","nav":"Insights & Articles"},
     {"slug":"contact","title":"Contact","nav":"Contact"}
   ]
 }

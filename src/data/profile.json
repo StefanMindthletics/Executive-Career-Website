@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "title": "From market research to global leadership",
+    "meta": "",
+    "body": "At GfK, I built an automotive research team. At Kantar, I led international customer experience engagements and helped clients put research to work in their operations. At Aeris, my team owns the relationship through onboarding, adoption and renewal.",
+    "cases": []
+  },
+  {
+    "title": "How I work",
+    "meta": "",
+    "body": "A fall in usage can mean that a customer is struggling. It can also be perfectly normal for their business. I want the account team to check what changed with the customer before deciding whether to intervene.",
+    "cases": []
+  },
+  {
+    "title": "Commercial accountability",
+    "meta": "",
+    "body": "A signed contract still leaves work to do. I bring sales, product and service teams together to agree what the customer needs to activate, who owns each handover and when we can start billing under the contract.",
+    "cases": [
+      "from-contract-signature-to-revenue-realization",
+      "turning-customer-intelligence-into-recurring-revenue-growth"
+    ]
+  }
+]

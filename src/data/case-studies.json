@@ -1,1 +1,251 @@
-[]
+[
+  {
+    "title": "Building a Global Customer Success\nGrowth Engine",
+    "slug": "building-a-global-customer-success-growth-engine",
+    "sector": "IND-02",
+    "domains": [
+      "EXP-03",
+      "EXP-05",
+      "EXP-06"
+    ],
+    "steps": [
+      "The strategic challenge",
+      "Designing the operating model",
+      "Business impact"
+    ],
+    "figure": "OP01",
+    "scene": "network",
+    "status": "Implemented",
+    "summary": "Account owners and specialists adopted shared standards for onboarding, adoption and renewal across direct and partner accounts."
+  },
+  {
+    "title": "Designing a Digital Growth Engine for a Premium Automotive Brand",
+    "slug": "designing-a-digital-growth-engine-for-a-premium-automotive-brand",
+    "sector": "IND-03",
+    "domains": [
+      "EXP-02",
+      "EXP-04",
+      "EXP-05"
+    ],
+    "steps": [
+      "Business challenge",
+      "Strategic approach and execution",
+      "Commercial outcome and estimated impact"
+    ],
+    "figure": "AU02",
+    "scene": "auto",
+    "status": "Delivered · Modeled opportunity",
+    "summary": "The team delivered the agreed work. The estimate of 117 additional qualified leads per 100,000 visitors uses an industry benchmark."
+  },
+  {
+    "title": "Building an AI-First\nCustomer Success Organization",
+    "slug": "building-an-ai-first-customer-success-organization",
+    "sector": "IND-01",
+    "domains": [
+      "EXP-03",
+      "EXP-06",
+      "EXP-07"
+    ],
+    "steps": [
+      "The transformation opportunity",
+      "Redesigning work around intelligence",
+      "Reported business impact"
+    ],
+    "figure": "OP03",
+    "status": "Reported productivity",
+    "summary": "The team reported freeing about a quarter of its working hours for other work. The team used that time for customer follow-up and planning."
+  },
+  {
+    "title": "From Contract Signature to Revenue Realization",
+    "slug": "from-contract-signature-to-revenue-realization",
+    "sector": "IND-02",
+    "domains": [
+      "EXP-03",
+      "EXP-05"
+    ],
+    "steps": [
+      "The business challenge",
+      "Redesigning the contract-to-value journey",
+      "Estimated first-year impact"
+    ],
+    "figure": "OP04",
+    "status": "First-year estimate",
+    "summary": "The model estimates a 10% reduction in median time to billable activation. Testing that estimate requires comparable onboarding groups."
+  },
+  {
+    "title": "From Reporting to Results:\nExecutive Governance That Drives Execution",
+    "slug": "from-reporting-to-results-executive-governance-that-drives-execution",
+    "sector": "IND-02",
+    "domains": [
+      "EXP-05",
+      "EXP-06"
+    ],
+    "steps": [
+      "The management challenge",
+      "Making executive governance actionable",
+      "Business impact and first-year target"
+    ],
+    "figure": "OP05",
+    "status": "First-year target",
+    "summary": "The team set a goal of closing 90% of priority actions on time, with evidence of completion."
+  },
+  {
+    "title": "Turning IoT Intelligence\ninto Commercial Advantage",
+    "slug": "turning-iot-intelligence-into-commercial-advantage",
+    "sector": "IND-02",
+    "domains": [
+      "EXP-02",
+      "EXP-03",
+      "EXP-08"
+    ],
+    "steps": [
+      "The commercial opportunity",
+      "Turning telemetry into a value proposition",
+      "Business impact"
+    ],
+    "figure": "OP06",
+    "status": "Commercial opportunity",
+    "summary": "Fleet data helped account teams identify relevant service proposals. A sale would need separate confirmation."
+  },
+  {
+    "title": "From Reactive Operations\nto Proactive Service Assurance",
+    "slug": "from-reactive-operations-to-proactive-service-assurance",
+    "sector": "IND-02",
+    "domains": [
+      "EXP-03",
+      "EXP-04"
+    ],
+    "steps": [
+      "The operational challenge",
+      "Prioritizing impact and preventing recurrence",
+      "Prioritizing impact and preventing recurrence"
+    ],
+    "figure": "OP07",
+    "status": "First-year estimate",
+    "summary": "The model estimates a 10% reduction in mean time to restore service for comparable high-priority incidents."
+  },
+  {
+    "title": "AI-Powered Customer Intelligence and\nContact Centre Transformation",
+    "slug": "ai-powered-customer-intelligence-and-contact-centre-transformation",
+    "sector": "IND-04",
+    "domains": [
+      "EXP-04",
+      "EXP-07",
+      "EXP-08"
+    ],
+    "steps": [
+      "Business challenge and strategic choice",
+      "AI transformation and implementation",
+      "Estimated business impact"
+    ],
+    "figure": "AV03",
+    "scene": "airline",
+    "status": "Implemented · Estimated capacity",
+    "summary": "The airline introduced call analysis. The projected hours represent time agents could use elsewhere. Cash savings would require a change in spending."
+  },
+  {
+    "title": "Building a Customer-Centric Operating Model for an International Airline",
+    "slug": "building-a-customer-centric-operating-model-for-an-international-airline",
+    "sector": "IND-04",
+    "domains": [
+      "EXP-04",
+      "EXP-05"
+    ],
+    "steps": [
+      "Business challenge and strategic objective",
+      "Strategic approach and operating model",
+      "Business impact"
+    ],
+    "figure": "AV02",
+    "status": "Performance target",
+    "summary": "The airline set a first-year goal of raising Net Promoter Score by five points."
+  },
+  {
+    "title": "Enterprise Customer Experience Transformation\nin the Airline Industry",
+    "slug": "enterprise-customer-experience-transformation-in-the-airline-industry",
+    "sector": "IND-04",
+    "domains": [
+      "EXP-04",
+      "EXP-05"
+    ],
+    "steps": [
+      "Business challenge and strategic objective",
+      "Strategic approach and leadership",
+      "Business impact and annual opportunity"
+    ],
+    "figure": "AV01",
+    "status": "Implemented · Annual scenario",
+    "summary": "The airline introduced a way to track passenger problems across the journey. The booking and call figures model what could change if teams acted on those findings."
+  },
+  {
+    "title": "Developing a Strategic Enterprise SaaS and Consulting Opportunity in Aviation",
+    "slug": "developing-a-strategic-enterprise-saas-and-consulting-opportunity-in-aviation",
+    "sector": "IND-04",
+    "domains": [
+      "EXP-01",
+      "EXP-02"
+    ],
+    "steps": [
+      "Market context and commercial opportunity",
+      "Value-based commercial strategy",
+      "Commercial outcome and strategic value"
+    ],
+    "figure": "AV04",
+    "status": "Contract agreed",
+    "summary": "The initial proposal was about €700,000. The parties agreed a two-year contract worth €680,000."
+  },
+  {
+    "title": "Turning Global Customer Intelligence into a Commercial Growth Platform",
+    "slug": "turning-global-customer-intelligence-into-a-commercial-growth-platform",
+    "sector": "IND-03",
+    "domains": [
+      "EXP-01",
+      "EXP-04",
+      "EXP-08"
+    ],
+    "steps": [
+      "Business challenge",
+      "Strategic approach and execution",
+      "Business impact"
+    ],
+    "figure": "AU01",
+    "status": "Program delivered",
+    "summary": "The dealer network could separate individual customer problems from recurring issues. Acquisition and retention were objectives."
+  },
+  {
+    "title": "Turning Customer Intelligence\ninto Recurring Revenue Growth",
+    "slug": "turning-customer-intelligence-into-recurring-revenue-growth",
+    "sector": "IND-02",
+    "domains": [
+      "EXP-03",
+      "EXP-08"
+    ],
+    "steps": [
+      "The commercial challenge",
+      "Turning signals into commercial actions",
+      "Reported business impact"
+    ],
+    "figure": "OP02",
+    "status": "Reported portfolio results",
+    "summary": "Annual recurring revenue grew 21% during the wider transformation, against an 18% target. The figures cover several initiatives."
+  },
+  {
+    "title": "From Customer Feedback to Commercial Intelligence: Applied AI in Pharmaceuticals",
+    "slug": "from-customer-feedback-to-commercial-intelligence-applied-ai-in-pharmaceuticals",
+    "sector": "IND-07",
+    "domains": [
+      "EXP-04",
+      "EXP-07",
+      "EXP-08"
+    ],
+    "steps": [
+      "Business challenge",
+      "AI-enabled workflow and implementation",
+      "Estimated annual impact"
+    ],
+    "figure": "PH03",
+    "scene": "pharmacy",
+    "status": "Modeled workload",
+    "summary": "The estimate of 800 fewer manual classifications a year assumes 2,000 comments and a 40% reduction in manual work after human review."
+  }
+]

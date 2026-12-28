@@ -1,0 +1,27 @@
+---
+import {Image} from 'astro:assets';
+import media from './data/visuals.json';
+import guidance from './data/frameworks.json';
+import cases from './data/case-studies.json';
+const {id}=Astro.props;
+const study=cases.find(c=>c.figure===id);
+const item=media[id];
+const photos=import.meta.glob('./assets/*.{webp,jpeg}',{eager:true,import:'default'});
+const diagrams=import.meta.glob('./assets/*.svg',{eager:true,query:'?url&no-inline',import:'default'});
+const key='./assets/'+item.file;
+const src=diagrams[key];
+---
+{id==='portrait' ?
+ <Image src={photos[key]} widths={[320,600,900]} sizes="(max-width:700px) 152px, 300px" alt={item.alt} loading="eager" fetchpriority="high" format="webp"/> :
+ <figure class:list={['visual',src?'exhibit':'scene']} data-visual={id}>
+  {src ? <>
+    <a class="enlarge" href={src} target="_blank" rel="noopener" aria-label={'Open full diagram in new tab — '+item.title}>
+     <img src={src} width={item.width} height={item.height} alt={item.alt} loading="lazy"/>
+    </a>
+    <figcaption><span>Illustrative framework · Open diagram to enlarge ↗</span>
+      <p class="decision">{study && <strong>{study.status} · </strong>}{study?.summary ?? guidance[id]}</p></figcaption>
+  </> : <>
+    <Image src={photos[key]} widths={[376,item.width]} sizes="(max-width:700px) 95vw, 40vw" alt={item.alt} loading="lazy" format="webp"/>
+    <figcaption>Illustrative scene</figcaption>
+  </>}
+ </figure>}

@@ -1,0 +1,289 @@
+{
+  "value": {
+    "file": "value.svg",
+    "title": "What supports sustainable growth?",
+    "alt": "Business growth:Expand accounts. Commercial excellence:Win viable deals. Executive leadership:Assign ownership. Applied AI:Improve decisions. Customer-centric transformation:Ease adoption. Customer evidence guides the next investment.",
+    "width": 960,
+    "height": 540
+  },
+  "principles": {
+    "file": "principles.svg",
+    "title": "How I lead a decision",
+    "alt": "Customer value:What changes for the customer?. Economics:What will the change cost?. Accountability:Who can make the decision?. Execution:When will we check progress?. Agree on a measure before committing resources.",
+    "width": 960,
+    "height": 540
+  },
+  "D01": {
+    "file": "D01.svg",
+    "title": "A joint plan for a strategic account",
+    "alt": "A joint plan for a strategic account Account lead:Sets priorities. Partner:Tests economics. Customer:Defines success. Joint review:Checks progress. Shared plan. Agree on the next expansion opportunity together.",
+    "width": 960,
+    "height": 540
+  },
+  "D02": {
+    "file": "D02.svg",
+    "title": "Which opportunities merit a proposal?",
+    "alt": "Which opportunities merit a proposal? Discovery:Identify need. Qualification:Test buyer fit. Business case:Compare costs. Negotiation:Agree terms. A viable deal has a buyer, a delivery plan and a credible return.",
+    "width": 960,
+    "height": 540
+  },
+  "D03": {
+    "file": "D03.svg",
+    "title": "What earns a renewal?",
+    "alt": "What earns a renewal? Onboard:First use. Adopt:Repeat use. Review:Value delivered. Renew:Recommit. Expand:New use case. Feed the next use case back into onboarding.",
+    "width": 960,
+    "height": 540
+  },
+  "D04": {
+    "file": "D04.svg",
+    "title": "One complaint can prompt two responses",
+    "alt": "One complaint can prompt two responses Customer feedback. Resolve the case:Contact the customer. Fix the pattern:Redesign the journey. Check both individual resolution and repeat complaints.",
+    "width": 960,
+    "height": 540
+  },
+  "D05": {
+    "file": "D05.svg",
+    "title": "How strategy changes daily work",
+    "alt": "How strategy changes daily work Strategic choice:Which outcome matters most?. Capabilities:What must teams learn or build?. Operating model:Who decides and who delivers?. Performance:What evidence will change the plan?. Use delivery results to revisit the original choice.",
+    "width": 960,
+    "height": 540
+  },
+  "D06": {
+    "file": "D06.svg",
+    "title": "What does a team need to own a result?",
+    "alt": "What does a team need to own a result? Direction:Define a shared outcome. Authority:Clarify decision rights. Capability:Coach on real decisions. Review:Remove recurring barriers. Leaders clear obstacles that teams cannot resolve alone.",
+    "width": 960,
+    "height": 540
+  },
+  "D07": {
+    "file": "D07.svg",
+    "title": "Which work should move to AI?",
+    "alt": "Which work should move to AI? Inspect the task. Stable rules:Automate repeatable steps. Ambiguous input:Use AI with human review. Keep consequential decisions with an accountable person.",
+    "width": 960,
+    "height": 540
+  },
+  "D08": {
+    "file": "D08.svg",
+    "title": "What should change the recommendation?",
+    "alt": "What should change the recommendation? Test the options. Market evidence:Demand and alternatives. Customer evidence:Needs and behaviour. Recommend a course of action and state what would reverse it.",
+    "width": 960,
+    "height": 540
+  },
+  "oversight": {
+    "file": "oversight.svg",
+    "title": "How an AI use case earns its place",
+    "alt": "Value:Baseline. Use case:Risk check. Redesign:New workflow. Oversight:Human sign-off. Adoption:Actual use. Benefits:Recheck value. Illustrative lifecycle. Revisit the baseline before expanding.",
+    "width": 960,
+    "height": 540
+  },
+  "OP01": {
+    "file": "OP01.svg",
+    "title": "Two routes to customer success",
+    "alt": "Two routes to customer success Shared specialists. Channel partner:Joint success plan. Direct customer:Account success plan. Both routes use common milestones for adoption and renewal.",
+    "width": 960,
+    "height": 540
+  },
+  "OP02": {
+    "file": "OP02.svg",
+    "title": "Lower usage calls for a conversation",
+    "alt": "Lower usage calls for a conversation Validate the signal. Expected variation:Update the baseline. Adoption barrier:Agree a recovery plan. Check usage again before classifying a renewal risk.",
+    "width": 960,
+    "height": 540
+  },
+  "OP03": {
+    "file": "OP03.svg",
+    "title": "Where customer teams retain control",
+    "alt": "Where customer teams retain control AI prepares:Summarise the account. Manager checks:Validate the context. Account lead acts:Choose an intervention. Team reviews:Check the customer response. Time released can support more customer conversations.",
+    "width": 960,
+    "height": 540
+  },
+  "OP04": {
+    "file": "OP04.svg",
+    "title": "When does a contract become billable?",
+    "alt": "When does a contract become billable? Signature:Agreed scope. Handover:Named owner. Readiness:Test service. Activation:Check terms. Billing depends on contract terms. Cash collection comes later.",
+    "width": 960,
+    "height": 540
+  },
+  "OP05": {
+    "file": "OP05.svg",
+    "title": "What closes an executive action?",
+    "alt": "What closes an executive action? Review:Open issue. Decide:Next action. Assign:Owner and date. Verify:Closure proof. First-year target • 90% of due actions closed on time with evidence.",
+    "width": 960,
+    "height": 540
+  },
+  "OP06": {
+    "file": "OP06.svg",
+    "title": "What can a connected fleet reveal?",
+    "alt": "What can a connected fleet reveal? Fleet:Device activity. Network:Traffic pattern. Analysis:Baseline check. Account team:Validate need. A usage change can suggest an opportunity. Confirm it with the customer.",
+    "width": 960,
+    "height": 540
+  },
+  "OP07": {
+    "file": "OP07.svg",
+    "title": "How a service alert reaches recovery",
+    "alt": "How a service alert reaches recovery Detect:Spot anomaly. Triage:Assess impact. Escalate:Assign expert. Verify:Check service. Keep the customer informed while engineers restore service.",
+    "width": 960,
+    "height": 540
+  },
+  "AV01": {
+    "file": "AV01.svg",
+    "title": "Where can an airline reduce friction?",
+    "alt": "Where can an airline reduce friction? Search:Identify booking barriers. Booking:Track direct conversion. Travel:Flag service problems. After travel:Find avoidable calls. Compare booking, passenger feedback and contact measures separately.",
+    "width": 960,
+    "height": 540
+  },
+  "AV02": {
+    "file": "AV02.svg",
+    "title": "Who owns the passenger experience?",
+    "alt": "Who owns the passenger experience? Journey owner:Sets priorities. Airport teams:Resolve issues. CX team:Finds patterns. Executives:Clear barriers. Passenger. Bring recurring problems to the people able to change the journey.",
+    "width": 960,
+    "height": 540
+  },
+  "AV03": {
+    "file": "AV03.svg",
+    "title": "How calls reveal recurring problems",
+    "alt": "How calls reveal recurring problems Calls:Capture speech. AI analysis:Group themes. Human review:Check meaning. Operations:Fix the cause. Measure repeat calls after the change to test whether it helped.",
+    "width": 960,
+    "height": 540
+  },
+  "AV04": {
+    "file": "AV04.svg",
+    "title": "What made the airline offer work?",
+    "alt": "What made the airline offer work? Revised agreement. SaaS platform:Collect passenger feedback. Consulting:Design how teams respond. The airline awarded a two-year engagement combining both services.",
+    "width": 960,
+    "height": 540
+  },
+  "AU01": {
+    "file": "AU01.svg",
+    "title": "What can a car dealer network learn?",
+    "alt": "What can a car dealer network learn? Driver feedback. Local recovery:Follow up with the driver. Network learning:Fix recurring issues. Compare feedback across dealers to spot problems worth fixing centrally.",
+    "width": 960,
+    "height": 540
+  },
+  "AU02": {
+    "file": "AU02.svg",
+    "title": "What if more car shoppers enquired?",
+    "alt": "What if more car shoppers enquired? Reference rate: 2.60%. Modelled rate: 2.86%. Estimated per 100,000 visits • 260 extra leads, about 117 qualified.",
+    "width": 960,
+    "height": 540
+  },
+  "PH03": {
+    "file": "PH03.svg",
+    "title": "AI-assisted coding of pharmacy feedback",
+    "alt": "AI-assisted coding of pharmacy feedback 2,000 comments. 800 fewer tasks (est.). Annual estimate • 2,500 interviews × 80% usable × 40% less manual coding.",
+    "width": 960,
+    "height": 540
+  },
+  "lifecycle": {
+    "file": "lifecycle.svg",
+    "title": "From the first sale to the next",
+    "alt": "Acquire:Buyer fit. Design:Success plan. Onboard:First use. Adopt:Repeat use. Prove value:Outcomes. Renew:Commitment. Expand:New need. Check adoption early. Measure renewal when the customer decides.",
+    "width": 960,
+    "height": 540
+  },
+  "commercial": {
+    "file": "commercial.svg",
+    "title": "How a deal becomes a larger account",
+    "alt": "Opportunity:Qualify. Discovery:Find need. ROI case:Test return. Negotiate:Agree terms. Implement:Deliver. Grow:Expand. Track bookings, recognised revenue and margin separately.",
+    "width": 960,
+    "height": 540
+  },
+  "finance": {
+    "file": "finance.svg",
+    "title": "Two financial needs behind a home purchase",
+    "alt": "Home buyer. Banking:How can I pay for it?. Insurance:Which losses are covered?. Test each proposition against the question the customer needs answered.",
+    "width": 960,
+    "height": 540
+  },
+  "network": {
+    "file": "network.webp",
+    "title": "Technology & connectivity",
+    "alt": "Two operations colleagues inspect a network diagram.",
+    "width": 752,
+    "height": 496
+  },
+  "auto": {
+    "file": "auto.webp",
+    "title": "Automotive",
+    "alt": "A showroom adviser helps a couple explore a car.",
+    "width": 752,
+    "height": 496
+  },
+  "airline": {
+    "file": "airline.webp",
+    "title": "Travel & Hospitality",
+    "alt": "A gate agent hands a boarding pass to a traveller.",
+    "width": 752,
+    "height": 496
+  },
+  "pharmacy": {
+    "file": "pharmacy.webp",
+    "title": "Pharmaceuticals & healthcare",
+    "alt": "A pharmacist explains a product to a customer.",
+    "width": 752,
+    "height": 496
+  },
+  "retail": {
+    "file": "retail.webp",
+    "title": "FMCG & Retail",
+    "alt": "A shopper compares two products in the same aisle.",
+    "width": 752,
+    "height": 496
+  },
+  "energy": {
+    "file": "energy.webp",
+    "title": "Energy, utilities, oil & gas",
+    "alt": "An engineer checks a tablet at a solar and wind farm.",
+    "width": 752,
+    "height": 496
+  },
+  "housing": {
+    "file": "housing.webp",
+    "title": "Financial services",
+    "alt": "An adviser and a couple review a home purchase.",
+    "width": 752,
+    "height": 496
+  },
+  "media": {
+    "file": "media.webp",
+    "title": "Media & Advertising",
+    "alt": "A recording crew films an interview.",
+    "width": 752,
+    "height": 496
+  },
+  "construction": {
+    "file": "construction.webp",
+    "title": "Real estate & Construction",
+    "alt": "Two supervisors compare plans with construction progress.",
+    "width": 752,
+    "height": 496
+  },
+  "freight": {
+    "file": "freight.webp",
+    "title": "Business services & additional industries",
+    "alt": "A truck leaves a distribution centre as others load.",
+    "width": 752,
+    "height": 496
+  },
+  "bridge": {
+    "file": "bridge.webp",
+    "title": "Leadership in conversation",
+    "alt": "Two executives walk together across a sunlit office bridge.",
+    "width": 752,
+    "height": 496
+  },
+  "workshop": {
+    "file": "workshop.webp",
+    "title": "Team decisions",
+    "alt": "A facilitator and colleagues organise ideas during a workshop.",
+    "width": 752,
+    "height": 496
+  },
+  "portrait": {
+    "file": "portrait.jpeg",
+    "title": "Executive portrait",
+    "alt": "Stefan Gabriel Andrei in a professional portrait.",
+    "width": 1122,
+    "height": 1402
+  }
+}

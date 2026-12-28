@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "title": "Business ownership and adoption",
+    "meta": "",
+    "body": "At Kantar, I worked with text and speech analytics, machine learning and automated coding to help clients interpret customer feedback. At Aeris, I applied that experience to the way Customer Success teams work, including how they use AI agents. My role covers the business case, solution design, implementation and adoption. I work with engineers and data scientists on the technical delivery.",
+    "cases": []
+  },
+  {
+    "title": "Airline customer intelligence",
+    "meta": "Implemented",
+    "body": "I led an airline project that brought passenger feedback, contact centre conversations and digital interactions together. Multilingual analysis helped identify why passengers called and where they struggled. Teams could review alerts, follow up with passengers and use specific conversations in coaching.",
+    "cases": [
+      "ai-powered-customer-intelligence-and-contact-centre-transformation"
+    ]
+  },
+  {
+    "title": "Pharmacy feedback",
+    "meta": "Implemented · Separate pilot",
+    "body": "I led the commercial work and designed a program for pharmacies in Iberia. The team used text analysis to group comments by topic and sentiment, then compared them with survey scores to guide follow-up and coaching. The pharmacy program went into operation. An extension for healthcare professionals reached pilot stage. Both focused on commercial relationships and service. Neither involved clinical decisions.",
+    "cases": [
+      "from-customer-feedback-to-commercial-intelligence-applied-ai-in-pharmaceuticals"
+    ]
+  },
+  {
+    "title": "Customer Success command center",
+    "meta": "Blueprint",
+    "body": "I wrote a blueprint for a Customer Success command center. It would bring contract, subscription, usage and service information into one view so regional leaders and account owners could decide where onboarding had stalled or a renewal needed attention.",
+    "cases": [
+      "building-an-ai-first-customer-success-organization"
+    ]
+  },
+  {
+    "title": "Human review and accountability",
+    "meta": "",
+    "body": "I start with a limited pilot and agree what would justify extending it. Teams use approved tools and data, respect contractual access limits and keep a record of where the information came from. People review uncertain classifications and sensitive interactions. Authorized managers make commercial decisions and decisions that could materially affect service.",
+    "cases": []
+  }
+]
