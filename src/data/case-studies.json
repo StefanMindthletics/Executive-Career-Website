@@ -247,5 +247,24 @@
     "scene": "pharmacy",
     "status": "Modeled workload",
     "summary": "The estimate of 800 fewer manual classifications a year assumes 2,000 comments and a 40% reduction in manual work after human review."
+  },
+  {
+    "title": "AI-first, data-driven Customer Success",
+    "slug": "ai-first-data-driven-customer-success",
+    "sector": "IND-02",
+    "domains": [
+      "EXP-03",
+      "EXP-05",
+      "EXP-07"
+    ],
+    "steps": [
+      "Which accounts need action this week?",
+      "How a signal becomes a decision",
+      "Did the customer see a difference?"
+    ],
+    "figure": "OP02",
+    "scene": "network",
+    "status": "Implemented",
+    "summary": "The transformation gave account teams a common way to challenge a risk flag, assign a response and check the customer outcome."
   }
 ]
